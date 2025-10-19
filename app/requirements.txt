@@ -1,0 +1,6 @@
+flask
+gunicorn
+pymysql
+sqlalchemy
+python-dotenv
+cryptography
